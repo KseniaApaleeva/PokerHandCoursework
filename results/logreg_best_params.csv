@@ -1,0 +1,2 @@
+Модель,Предобработка,C,class_weight,Macro-F1 CV,"Время подбора, с",Количество фолдов,random_state
+Logistic Regression,StandardScaler,0.1,None,0.06677310969039647,1008.9192736999976,3,42

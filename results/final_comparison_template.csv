@@ -1,0 +1,6 @@
+Модель,Accuracy,Macro-F1,Weighted-F1,Balanced Accuracy,Размер обучения,"Время обучения, с","Время предсказания, с"
+DummyClassifier,,,,,,,
+Logistic Regression,,,,,,,
+SVM-RBF,,,,,,,
+Random Forest,,,,,,,
+XGBoost,,,,,,,
