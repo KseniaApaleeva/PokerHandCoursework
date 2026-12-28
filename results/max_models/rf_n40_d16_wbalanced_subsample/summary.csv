@@ -1,0 +1,9 @@
+,mean,std
+Accuracy,1.0,0.0
+Macro-F1,1.0,0.0
+Weighted-F1,1.0,0.0
+Balanced Accuracy,1.0,0.0
+Macro Precision,1.0,0.0
+Macro Recall,1.0,0.0
+fit_time_seconds,7.581520300009288,0.2996593399676546
+predict_time_seconds,0.47426523332251236,0.010342085865868579

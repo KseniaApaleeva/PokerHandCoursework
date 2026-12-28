@@ -1,0 +1,15 @@
+feature,importance
+pair_count,0.49378732
+unique_ranks,0.34516105
+triple_count,0.11872976
+unique_suits,0.013740246
+rank_span_high,0.012624311
+rank_gaps_high,0.009045755
+rank_gaps_low,0.0028164822
+max_rank_count,0.0017945267
+max_rank,0.0013242753
+rank_span_low,0.00096236524
+max_rank_gap_high,7.5634644e-06
+max_rank_gap_low,4.954112e-06
+max_suit_count,7.5915665e-07
+min_rank,7.119364e-07

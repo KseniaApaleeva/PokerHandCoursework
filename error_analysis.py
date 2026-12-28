@@ -77,10 +77,16 @@ def build_error_table(
         errors["sample_id"]
     ]
 
-    errors["Карты"] = wrong_cards.apply(
-        format_hand,
-        axis=1
-    ).to_numpy()
+    if errors.empty:
+        errors["Карты"] = pd.Series(
+            index=errors.index,
+            dtype="str"
+        )
+    else:
+        errors["Карты"] = wrong_cards.apply(
+            format_hand,
+            axis=1
+        ).to_numpy()
 
     errors["Истинная комбинация"] = (
         errors["y_true"].map(CLASS_NAMES)

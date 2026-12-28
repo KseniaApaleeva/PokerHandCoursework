@@ -108,7 +108,7 @@ def plot_confusion_matrices(
             print(f"{model_name}: матрица пока отсутствует")
             continue
 
-        matrix = pd.read_csv(path, index_col=0)
+        matrix = pd.read_csv(path)
 
         if matrix.shape != (10, 10):
             raise ValueError(f"Некорректная матрица: {path}")
