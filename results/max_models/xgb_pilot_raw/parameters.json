@@ -1,0 +1,16 @@
+{
+    "memory": "None",
+    "steps": "[('features', 'passthrough'), ('classifier', PokerXGBClassifier())]",
+    "transform_input": "None",
+    "verbose": "False",
+    "features": "'passthrough'",
+    "classifier": "PokerXGBClassifier()",
+    "classifier__class_weight": "None",
+    "classifier__colsample_bytree": "1.0",
+    "classifier__learning_rate": "0.2",
+    "classifier__max_depth": "5",
+    "classifier__n_estimators": "50",
+    "classifier__n_jobs": "-1",
+    "classifier__random_state": "42",
+    "classifier__subsample": "1.0"
+}

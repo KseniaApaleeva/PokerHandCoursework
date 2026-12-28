@@ -1,0 +1,4 @@
+Модель,Accuracy,Macro-F1,Weighted-F1,Balanced Accuracy,Macro Precision,Macro Recall,fold,fit_time_seconds,predict_time_seconds
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,0,7.274846000014804,0.48454599996330217
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1,7.596081099996809,0.47438680002233014
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,2,7.8736338000162505,0.4638628999819048
