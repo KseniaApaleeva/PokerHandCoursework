@@ -1,0 +1,33 @@
+mean_fit_time,std_fit_time,mean_score_time,std_score_time,param_classifier__C,param_classifier__class_weight,param_classifier__gamma,param_features__kw_args,param_preprocessing,params,split0_test_score,split1_test_score,split2_test_score,mean_test_score,std_test_score,rank_test_score,Количество признаков
+0.9090838432312012,0.033707764487694004,0.9674866994222006,0.0085046218337969,10,,scale,{'include_original': False},StandardScaler(),"{'classifier__C': 10, 'classifier__class_weight': None, 'classifier__gamma': 'scale', 'features__kw_args': {'include_original': False}, 'preprocessing': StandardScaler()}",0.9548527808069792,0.9355311355311354,0.9980419480473077,0.9628086214618076,0.026132635672045202,3,14
+0.850022554397583,0.031020671507763265,0.9586407343546549,0.032841112862301916,10,balanced,scale,{'include_original': False},StandardScaler(),"{'classifier__C': 10, 'classifier__class_weight': 'balanced', 'classifier__gamma': 'scale', 'features__kw_args': {'include_original': False}, 'preprocessing': StandardScaler()}",0.9548527808069792,0.9355311355311354,0.9980419480473077,0.9628086214618076,0.026132635672045202,3,14
+5.938024997711182,0.32626936042963844,5.268168926239014,0.03125117359962707,10,,scale,{'include_original': True},"ColumnTransformer(transformers=[('original',
+                                 OneHotEncoder(handle_unknown='ignore',
+                                               sparse_output=False),
+                                 ['S1', 'C1', 'S2', 'C2', 'S3', 'C3', 'S4',
+                                  'C4', 'S5', 'C5']),
+                                ('additional', StandardScaler(),
+                                 [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+                                  21, 22, 23])])","{'classifier__C': 10, 'classifier__class_weight': None, 'classifier__gamma': 'scale', 'features__kw_args': {'include_original': True}, 'preprocessing': ColumnTransformer(transformers=[('original',
+                                 OneHotEncoder(handle_unknown='ignore',
+                                               sparse_output=False),
+                                 ['S1', 'C1', 'S2', 'C2', 'S3', 'C3', 'S4',
+                                  'C4', 'S5', 'C5']),
+                                ('additional', StandardScaler(),
+                                 [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+                                  21, 22, 23])])}",0.9548527808069792,0.9752445551589604,0.9676322047807092,0.9659098469155496,0.0084135209738962,1,24
+5.674109935760498,0.21523529009847112,5.298408667246501,0.08714616362315103,10,balanced,scale,{'include_original': True},"ColumnTransformer(transformers=[('original',
+                                 OneHotEncoder(handle_unknown='ignore',
+                                               sparse_output=False),
+                                 ['S1', 'C1', 'S2', 'C2', 'S3', 'C3', 'S4',
+                                  'C4', 'S5', 'C5']),
+                                ('additional', StandardScaler(),
+                                 [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+                                  21, 22, 23])])","{'classifier__C': 10, 'classifier__class_weight': 'balanced', 'classifier__gamma': 'scale', 'features__kw_args': {'include_original': True}, 'preprocessing': ColumnTransformer(transformers=[('original',
+                                 OneHotEncoder(handle_unknown='ignore',
+                                               sparse_output=False),
+                                 ['S1', 'C1', 'S2', 'C2', 'S3', 'C3', 'S4',
+                                  'C4', 'S5', 'C5']),
+                                ('additional', StandardScaler(),
+                                 [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+                                  21, 22, 23])])}",0.9548527808069792,0.9752445551589604,0.9676322047807092,0.9659098469155496,0.0084135209738962,1,24
