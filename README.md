@@ -2,6 +2,15 @@
 
 Курсовая работа по дисциплине «Машинное обучение».
 
+**Авторы:** Апалеева К. А., Тарасов М. Н.
+
+## Материалы курсовой работы
+
+- [Отчёт](report.md) – описание исследования, эксперименты, результаты и выводы.
+- [Исследовательский ноутбук](analysis.ipynb) – анализ данных, моделирование и оценка качества.
+- [Приложение Streamlit](app.py) – распознавание комбинации из пяти карт.
+- [Результаты экспериментов](results/) и [графики](plots/).
+
 ## Цель проекта
 
 Исследование и сравнение алгоритмов машинного обучения
@@ -46,7 +55,7 @@ https://archive.ics.uci.edu/dataset/158/poker+hand
 - Анализ ошибок классификации.
 - Проверка на ручных примерах.
 
-Основная метрика сравнения — Macro-F1.
+Основная метрика сравнения – Macro-F1.
 
 ## Итоговые результаты
 
@@ -98,6 +107,7 @@ Accuracy недостаточно для оценки качества клас�
 
 | Файл или папка | Назначение |
 |---|---|
+| report.md | Итоговый отчёт по курсовой работе |
 | analysis.ipynb | Основной исследовательский ноутбук |
 | app.py | Приложение Streamlit |
 | baseline.py | Базовая модель |
@@ -134,5 +144,75 @@ Accuracy недостаточно для оценки качества клас�
 
 Рекомендуемая версия Python: 3.14.
 
+1. Клонируйте репозиторий и перейдите в корневую папку проекта:
+
 ```bash
-python -m pip install -r requirements.txt
+git clone https://github.com/KseniaApaleeva/PokerHandCoursework.git
+cd PokerHandCoursework
+```
+
+2. Создайте виртуальное окружение.
+
+Windows (PowerShell):
+
+```powershell
+python -m venv .venv
+```
+
+Linux и macOS:
+
+```bash
+python3 -m venv .venv
+```
+
+3. Установите зависимости из файла `requirements.txt`.
+
+Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Linux и macOS:
+
+```bash
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+## Запуск исследовательского ноутбука
+
+Из корневой папки проекта запустите JupyterLab.
+
+Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\python.exe -m jupyter lab
+```
+
+Linux и macOS:
+
+```bash
+.venv/bin/python -m jupyter lab
+```
+
+Откройте файл [analysis.ipynb](analysis.ipynb) и выполните все ячейки (Run All Cells).
+Ноутбук использует сохранённые результаты экспериментов; повторное обучение моделей для просмотра и анализа результатов не требуется.
+
+## Запуск приложения Streamlit
+
+Из корневой папки проекта выполните команду.
+
+Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+Linux и macOS:
+
+```bash
+.venv/bin/python -m streamlit run app.py
+```
+
+Откройте приложение в браузере по адресу http://localhost:8501.
+Выберите масти и номиналы пяти различных карт. Приложение покажет правильную комбинацию по правилам покера и предсказания сохранённых обученных моделей.
