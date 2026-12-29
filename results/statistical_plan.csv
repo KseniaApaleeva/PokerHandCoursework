@@ -1,0 +1,11 @@
+Модель A,Модель B,alpha,bootstrap_iterations,seed,correction
+final_dummy,final_logreg,0.05,1000,42,Holm
+final_dummy,final_svm,0.05,1000,42,Holm
+final_dummy,final_rf,0.05,1000,42,Holm
+final_dummy,final_xgb,0.05,1000,42,Holm
+final_logreg,final_svm,0.05,1000,42,Holm
+final_logreg,final_rf,0.05,1000,42,Holm
+final_logreg,final_xgb,0.05,1000,42,Holm
+final_svm,final_rf,0.05,1000,42,Holm
+final_svm,final_xgb,0.05,1000,42,Holm
+final_rf,final_xgb,0.05,1000,42,Holm

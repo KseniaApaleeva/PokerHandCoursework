@@ -1,0 +1,2 @@
+Модель,Accuracy,Macro-F1,Weighted-F1,Balanced Accuracy,Macro Precision,Macro Recall,Размер обучения,Размер проверки,"Время обучения, с","Время предсказания, с"
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,819727,205283,11.662484500033315,1.2540150999993784

@@ -1,0 +1,4 @@
+Модель,Количество признаков,Размер обучения,Параметры
+DummyClassifier,10,819727,"{'constant': None, 'random_state': None, 'strategy': 'most_frequent'}"
+Logistic Regression,14,819727,"{'C': 0.1, 'class_weight': 'balanced', 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': 0.0, 'max_iter': 300, 'n_jobs': None, 'penalty': 'deprecated', 'random_state': 42, 'solver': 'lbfgs', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}"
+SVM-RBF,24,10000,"{'C': 10, 'break_ties': False, 'cache_size': 256, 'class_weight': None, 'coef0': 0.0, 'decision_function_shape': 'ovr', 'degree': 3, 'gamma': 'scale', 'kernel': 'rbf', 'max_iter': -1, 'probability': 'deprecated', 'random_state': None, 'shrinking': True, 'tol': 0.001, 'verbose': False}"

@@ -1,0 +1,6 @@
+Модель,Правильно,Ошибок,Accuracy
+DummyClassifier,1,9,0.1
+Logistic Regression,10,0,1.0
+SVM-RBF,10,0,1.0
+Random Forest,10,0,1.0
+XGBoost,10,0,1.0

@@ -1,0 +1,4 @@
+sample_id,y_true,y_pred,model_name,experiment_id,Карты,Истинная комбинация,Предсказанная комбинация
+233415,5,9,Logistic Regression,error_analysis,A♦ J♦ 10♦ 9♦ Q♦,Флеш,Флеш-рояль
+271983,5,9,Logistic Regression,error_analysis,9♦ Q♦ 10♦ J♦ A♦,Флеш,Флеш-рояль
+475922,1,8,Logistic Regression,error_analysis,A♥ 4♥ 4♦ 2♥ 3♥,Одна пара,Стрит-флеш

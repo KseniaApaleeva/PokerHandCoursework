@@ -1,0 +1,21 @@
+sample_id,y_true,y_pred,model_name,experiment_id,Карты,Истинная комбинация,Предсказанная комбинация
+23271,4,0,SVM-RBF,error_analysis,J♦ K♦ Q♦ 10♦ A♠,Стрит,Старшая карта
+47783,6,3,SVM-RBF,error_analysis,Q♥ A♠ Q♣ A♦ A♥,Фулл-хаус,Тройка
+157347,5,0,SVM-RBF,error_analysis,J♥ A♥ Q♥ 9♥ K♥,Флеш,Старшая карта
+233415,5,9,SVM-RBF,error_analysis,A♦ J♦ 10♦ 9♦ Q♦,Флеш,Флеш-рояль
+256371,5,8,SVM-RBF,error_analysis,10♣ 7♣ Q♣ 8♣ 9♣,Флеш,Стрит-флеш
+271983,5,9,SVM-RBF,error_analysis,9♦ Q♦ 10♦ J♦ A♦,Флеш,Флеш-рояль
+317766,4,0,SVM-RBF,error_analysis,10♦ Q♦ K♦ A♠ J♦,Стрит,Старшая карта
+322590,6,3,SVM-RBF,error_analysis,A♠ K♦ K♠ K♥ A♦,Фулл-хаус,Тройка
+332801,6,3,SVM-RBF,error_analysis,A♣ J♠ J♣ J♦ A♠,Фулл-хаус,Тройка
+391206,6,3,SVM-RBF,error_analysis,A♣ K♠ A♠ K♦ K♣,Фулл-хаус,Тройка
+416080,6,3,SVM-RBF,error_analysis,K♥ 2♠ 2♦ 2♥ K♠,Фулл-хаус,Тройка
+548927,6,3,SVM-RBF,error_analysis,A♠ K♦ A♥ K♥ K♠,Фулл-хаус,Тройка
+579204,4,0,SVM-RBF,error_analysis,K♦ J♦ 10♦ Q♦ A♠,Стрит,Старшая карта
+602500,6,3,SVM-RBF,error_analysis,A♠ J♦ J♣ J♠ A♣,Фулл-хаус,Тройка
+635714,4,8,SVM-RBF,error_analysis,3♦ 5♣ A♦ 2♦ 4♦,Стрит,Стрит-флеш
+698173,5,8,SVM-RBF,error_analysis,5♥ 4♥ 2♥ 6♥ 7♥,Флеш,Стрит-флеш
+887236,6,3,SVM-RBF,error_analysis,2♥ K♠ 2♦ 2♠ K♥,Фулл-хаус,Тройка
+918152,6,3,SVM-RBF,error_analysis,Q♦ A♦ A♠ Q♣ Q♠,Фулл-хаус,Тройка
+925071,5,8,SVM-RBF,error_analysis,6♦ A♦ 5♦ 4♦ 3♦,Флеш,Стрит-флеш
+962426,6,3,SVM-RBF,error_analysis,J♠ A♠ J♣ J♥ A♥,Фулл-хаус,Тройка

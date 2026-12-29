@@ -1,0 +1,20 @@
+{
+    "Модель": "DummyClassifier",
+    "experiment_id": "final_dummy",
+    "Размер обучения": 819727,
+    "Время обучения, с": 0.07606559999112505,
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.5.4",
+    "pandas_version": "3.1.0",
+    "joblib_version": "1.6.0",
+    "Параметры": {
+        "memory": "None",
+        "steps": "[('classifier', DummyClassifier(strategy='most_frequent'))]",
+        "transform_input": "None",
+        "verbose": "False",
+        "classifier": "DummyClassifier(strategy='most_frequent')",
+        "classifier__constant": "None",
+        "classifier__random_state": "None",
+        "classifier__strategy": "'most_frequent'"
+    }
+}

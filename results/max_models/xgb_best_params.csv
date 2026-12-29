@@ -1,0 +1,2 @@
+experiment_id,feature_mode,n_estimators,max_depth,learning_rate,class_weight,random_state,Accuracy,Macro-F1,Macro-F1 std,Weighted-F1,Balanced Accuracy,fit_time_seconds
+xgb_n100_d5_lr0.2_wNone,engineered,100,5,0.2,,42,0.9999963411778481,0.9856237879767291,0.024900329644687677,0.9999955621112567,0.98,21.49544173333561

@@ -1,0 +1,7 @@
+{
+    "feature_mode": "engineered",
+    "n_estimators": 40,
+    "max_depth": 16,
+    "class_weight": "balanced_subsample",
+    "random_state": 42
+}

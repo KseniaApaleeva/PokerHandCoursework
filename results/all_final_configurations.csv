@@ -1,0 +1,6 @@
+Модель,experiment_id,Количество признаков,Размер обучения,"Время обучения, с",C,gamma,class_weight,n_estimators,max_depth,learning_rate
+DummyClassifier,final_dummy,10,819727,0.07606559999112505,,,,,,
+Logistic Regression,final_logreg,14,819727,41.0640238999913,0.1,,balanced,,,
+SVM-RBF,final_svm,24,10000,5.827436600011424,10.0,scale,,,,
+Random Forest,final_rf,14,819727,11.662484500033315,,,balanced_subsample,40.0,16.0,
+XGBoost,final_xgb,14,819727,25.270690600038506,,,,100.0,5.0,0.2

@@ -1,0 +1,2 @@
+experiment_id,feature_mode,n_estimators,max_depth,class_weight,random_state,Accuracy,Macro-F1,Macro-F1 std,Weighted-F1,Balanced Accuracy,fit_time_seconds
+rf_n40_d16_wbalanced_subsample,engineered,40,16,balanced_subsample,42,1.0,1.0,0.0,1.0,1.0,7.581520300009288
